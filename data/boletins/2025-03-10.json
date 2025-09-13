@@ -1,0 +1,26 @@
+{
+  "periodo": {
+    "inicio": "2025-03-10",
+    "fim": "2025-03-16"
+  },
+  "qtd_partidas": 1,
+  "estreias": [],
+  "lideres_ranking": [
+    "Corinthians Feminino",
+    "Palmeiras Feminino"
+  ],
+  "lideres_vitorias": 1,
+  "artilheiras": [
+    {
+      "nome": "Bia Zaneratto",
+      "gols": 2
+    }
+  ],
+  "jogo_destaque": {
+    "data": "2025-03-15",
+    "mandante": "Palmeiras Feminino",
+    "visitante": "Santos Feminino",
+    "placar": "3-2",
+    "gols_total": 5
+  }
+}

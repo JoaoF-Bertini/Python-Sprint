@@ -1,0 +1,39 @@
+[
+  {
+    "data": "2025-03-01",
+    "mandante": "Corinthians Feminino",
+    "visitante": "Palmeiras Feminino",
+    "gols_mandante": 2,
+    "gols_visitante": 1,
+    "gols": [
+      {"jogadora": "Gabi Zanotti", "time": "Corinthians Feminino", "minuto": 12},
+      {"jogadora": "Millene", "time": "Corinthians Feminino", "minuto": 55},
+      {"jogadora": "Bia Zaneratto", "time": "Palmeiras Feminino", "minuto": 77}
+    ]
+  },
+  {
+    "data": "2025-03-15",
+    "mandante": "Palmeiras Feminino",
+    "visitante": "Santos Feminino",
+    "gols_mandante": 3,
+    "gols_visitante": 2,
+    "gols": [
+      {"jogadora": "Bia Zaneratto", "time": "Palmeiras Feminino", "minuto": 10},
+      {"jogadora": "Bia Zaneratto", "time": "Palmeiras Feminino", "minuto": 40},
+      {"jogadora": "Byanca Brasil", "time": "Santos Feminino", "minuto": 60},
+      {"jogadora": "Millene", "time": "Santos Feminino", "minuto": 72},
+      {"jogadora": "Amanda", "time": "Palmeiras Feminino", "minuto": 85}
+    ]
+  },
+  {
+    "data": "2025-04-10",
+    "mandante": "Ferroviária",
+    "visitante": "Palmeiras Feminino",
+    "gols_mandante": 0,
+    "gols_visitante": 2,
+    "gols": [
+      {"jogadora": "Bia Zaneratto", "time": "Palmeiras Feminino", "minuto": 21},
+      {"jogadora": "Amanda", "time": "Palmeiras Feminino", "minuto": 79}
+    ]
+  }
+]

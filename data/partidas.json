@@ -78,5 +78,14 @@
       }
     ],
     "estreias": []
+  },
+  {
+    "data": "2025-03-25",
+    "mandante": "Palmeiras Feminino",
+    "visitante": "Corinthians Feminino",
+    "gols_mandante": 3,
+    "gols_visitante": 1,
+    "gols": [],
+    "estreias": []
   }
 ]
